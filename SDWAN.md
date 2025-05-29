@@ -158,6 +158,9 @@
 
 12. Si trabajamos en maximize bandwith : lo unico que le importa es que ambos puertos cumplan con el SLA pactado
 
+![image](https://github.com/user-attachments/assets/937be72e-c0c3-47ed-86ab-14323b5bc6de)
+
+
 
 
 
